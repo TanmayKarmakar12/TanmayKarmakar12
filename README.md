@@ -1,28 +1,28 @@
 # Hi there, I'm Tanmay Karmakar 👋 
 ### Frontend & Full-Stack Developer | React.js | Next.js | Modern UI/UX
 
-I am a results-driven **Frontend Developer** with a background in Computer Science (B.Sc., 9.28 CGPA)[cite: 1]. I specialize in building scalable, component-driven web applications using **React.js, Next.js, JavaScript (ES6+), and Tailwind CSS**[cite: 1]. 
+I am a results-driven **Frontend Developer** with a background in Computer Science (B.Sc., 9.28 CGPA)[cite: 1]. I specialize in building scalable, component-driven web applications using **React.js, Next.js, JavaScript (ES6+), and Tailwind CSS**. 
 
-⚡ **Key Highlight:** Passionate about web performance optimization—I recently refactored React architectures to boost frontend loading speeds by **35%**, driving Google Lighthouse scores from **65 to 95+**[cite: 1].
+⚡ **Key Highlight:** Passionate about web performance optimization—I recently refactored React architectures to boost frontend loading speeds by **35%**, driving Google Lighthouse scores from **65 to 95+**.
 
 ---
 
 ## 🛠️ Tech Stack & Skills
 
-- **Frontend & UI:** React.js, Next.js, Redux Toolkit, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap[cite: 1]
-- **Backend & Database:** Node.js, Express.js, MongoDB, RESTful APIs, JWT Authentication[cite: 1]
-- **Performance & Tools:** Webpack, Vite, Git, GitHub, Postman, Figma, Vercel, Netlify, Render[cite: 1]
+- **Frontend & UI:** React.js, Next.js, Redux Toolkit, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap
+- **Backend & Database:** Node.js, Express.js, MongoDB, RESTful APIs, JWT Authentication
+- **Performance & Tools:** Webpack, Vite, Git, GitHub, Postman, Figma, Vercel, Netlify, Render
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🛍️ 1. Food Delivery & E-Commerce Web Application
-* **Tech Stack:** React.js, Tailwind CSS, Redux Toolkit[cite: 1]
+* **Tech Stack:** React.js, Tailwind CSS, Redux Toolkit
 * **Key Features:**
   - Dynamic product searching, real-time category filtering, and interactive cart management[cite: 1].
   - Automated dynamic billing engine computing subtotals, delivery fees, dynamic taxes, and final totals in real time[cite: 1].
-* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+* 🔗 [Live Demo](https://food-delivery-tanmay.netlify.app/) | 💻 [Source Code](#)
 
 ---
 
