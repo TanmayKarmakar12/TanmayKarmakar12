@@ -1,7 +1,7 @@
 # Hi there, I'm Tanmay Karmakar 👋 
 ### Frontend & Full-Stack Developer | React.js | Next.js | Modern UI/UX
 
-I am a results-driven **Frontend Developer** with a background in Computer Science (B.Sc., 9.28 CGPA)[cite: 1]. I specialize in building scalable, component-driven web applications using **React.js, Next.js, JavaScript (ES6+), and Tailwind CSS**. 
+I am a results-driven **Frontend Developer** with a background in Computer Science (B.Sc., 9.28 CGPA) from Asutosh College, Kolkata. I specialize in building scalable, component-driven web applications using **React.js, Next.js, JavaScript (ES6+), and Tailwind CSS**. 
 
 ⚡ **Key Highlight:** Passionate about web performance optimization—I recently refactored React architectures to boost frontend loading speeds by **35%**, driving Google Lighthouse scores from **65 to 95+**.
 
@@ -20,36 +20,36 @@ I am a results-driven **Frontend Developer** with a background in Computer Scien
 ### 🛍️ 1. Food Delivery & E-Commerce Web Application
 * **Tech Stack:** React.js, Tailwind CSS, Redux Toolkit
 * **Key Features:**
-  - Dynamic product searching, real-time category filtering, and interactive cart management[cite: 1].
-  - Automated dynamic billing engine computing subtotals, delivery fees, dynamic taxes, and final totals in real time[cite: 1].
-* 🔗 [Live Demo](https://food-delivery-tanmay.netlify.app/) | 💻 [Source Code](#)
+  - Dynamic product searching, real-time category filtering, and interactive cart management.
+  - Automated dynamic billing engine computing subtotals, delivery fees, dynamic taxes, and final totals in real time.
+* 🔗 [Live Demo](https://food-delivery-tanmay.netlify.app/) | 💻 [Source Code](https://github.com/TanmayKarmakar12/Food-Delivery)
 
 ---
 
 ### 📚 2. Modern Online Bookstore Application
-* **Tech Stack:** React.js, Tailwind CSS, React-Toastify[cite: 1]
+* **Tech Stack:** React.js, Tailwind CSS, React-Toastify
 * **Key Features:**
-  - Adaptive Dark/Light theme switching engine with state persistent via `LocalStorage`[cite: 1].
-  - Interactive checkout modal with user validation, custom toast notifications, and instant PDF digital previews[cite: 1].
-* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+  - Adaptive Dark/Light theme switching engine with state persistent via `LocalStorage`.
+  - Interactive checkout modal with user validation, custom toast notifications, and instant PDF digital previews.
+* 🔗 [Live Demo](https://books-storetk.netlify.app/) | 💻 [Source Code](https://github.com/TanmayKarmakar12/Books-Store)
 
 ---
 
 ### 🤖 3. Gemini AI Web Application Clone
-* **Tech Stack:** React.js, Vite, Tailwind CSS, Gemini API[cite: 1]
+* **Tech Stack:** React.js, Vite, Tailwind CSS, Gemini API.
 * **Key Features:**
   - High-fidelity UI replication of the Gemini interface with custom gradients and responsive design.
   - Interactive collapsible sidebar, dynamic user welcome workflows, and active prompt submission integrated with the Gemini API.
-* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+* 🔗 [Live Demo](https://gemini-clone-tk.netlify.app/) | 💻 [Source Code](https://github.com/TanmayKarmakar12/Gemini-Clone)
 
 ---
 
 ### 🎵 4. Spotify Web Player Clone
-* **Tech Stack:** React.js, Tailwind CSS, REST APIs[cite: 1]
+* **Tech Stack:** React.js, Tailwind CSS, REST APIs.
 * **Key Features:**
-  - Pixel-perfect, high-fidelity replica of the desktop streaming player[cite: 1].
-  - Fluid, multi-device layout breaking seamlessly across mobile, tablet, and desktop viewports[cite: 1].
-* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+  - Pixel-perfect, high-fidelity replica of the desktop streaming player.
+  - Fluid, multi-device layout breaking seamlessly across mobile, tablet, and desktop viewports.
+* 🔗 [Live Demo](https://spotify-clone-tk.netlify.app/) | 💻 [Source Code](https://github.com/TanmayKarmakar12/Spotify-Clone)
 
 ---
 
