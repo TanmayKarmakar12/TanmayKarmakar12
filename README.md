@@ -1,38 +1,68 @@
-# Hi 👋, I'm Tanmay Karmakar
+# Hi there, I'm Tanmay Karmakar 👋 
+### Frontend & Full-Stack Developer | React.js | Next.js | Modern UI/UX
 
-### A passionate Frontend Developer from India
+I am a results-driven **Frontend Developer** with a background in Computer Science (B.Sc., 9.28 CGPA)[cite: 1]. I specialize in building scalable, component-driven web applications using **React.js, Next.js, JavaScript (ES6+), and Tailwind CSS**[cite: 1]. 
 
-<!-- Profile Views Badge -->
-![Profile views](https://komarev.com/ghpvc/?username=TanmayKarmakar12&color=blue)
+⚡ **Key Highlight:** Passionate about web performance optimization—I recently refactored React architectures to boost frontend loading speeds by **35%**, driving Google Lighthouse scores from **65 to 95+**[cite: 1].
 
 ---
 
-- 🌱 I’m currently learning **Node.js and Express**
-- 💬 Ask me about **JavaScript, React, TypeScript, and Tailwind CSS**
-- 📫 How to reach me **tanmaykarmakar87866@gmail.com**
+## 🛠️ Tech Stack & Skills
 
-### Connect with me:
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30"/>](https://www.linkedin.com/in/tanmay-karmakar-451b22214/)
-[<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" height="30"/>](https://x.com/TanmayKarma3107)
+- **Frontend & UI:** React.js, Next.js, Redux Toolkit, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap[cite: 1]
+- **Backend & Database:** Node.js, Express.js, MongoDB, RESTful APIs, JWT Authentication[cite: 1]
+- **Performance & Tools:** Webpack, Vite, Git, GitHub, Postman, Figma, Vercel, Netlify, Render[cite: 1]
 
-### Languages and Tools:
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-</p>
+---
 
-### Support:
-[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="40">](https://www.buymeacoffee.com/yourusername)
+## 🚀 Featured Projects
+
+### 🛍️ 1. Food Delivery & E-Commerce Web Application
+* **Tech Stack:** React.js, Tailwind CSS, Redux Toolkit[cite: 1]
+* **Key Features:**
+  - Dynamic product searching, real-time category filtering, and interactive cart management[cite: 1].
+  - Automated dynamic billing engine computing subtotals, delivery fees, dynamic taxes, and final totals in real time[cite: 1].
+* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+
+---
+
+### 📚 2. Modern Online Bookstore Application
+* **Tech Stack:** React.js, Tailwind CSS, React-Toastify[cite: 1]
+* **Key Features:**
+  - Adaptive Dark/Light theme switching engine with state persistent via `LocalStorage`[cite: 1].
+  - Interactive checkout modal with user validation, custom toast notifications, and instant PDF digital previews[cite: 1].
+* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+
+---
+
+### 🤖 3. Gemini AI Web Application Clone
+* **Tech Stack:** React.js, Vite, Tailwind CSS, Gemini API[cite: 1]
+* **Key Features:**
+  - High-fidelity UI replication of the Gemini interface with custom gradients and responsive design.
+  - Interactive collapsible sidebar, dynamic user welcome workflows, and active prompt submission integrated with the Gemini API.
+* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+
+---
+
+### 🎵 4. Spotify Web Player Clone
+* **Tech Stack:** React.js, Tailwind CSS, REST APIs[cite: 1]
+* **Key Features:**
+  - Pixel-perfect, high-fidelity replica of the desktop streaming player[cite: 1].
+  - Fluid, multi-device layout breaking seamlessly across mobile, tablet, and desktop viewports[cite: 1].
+* 🔗 [Live Demo](#) | 💻 [Source Code](#)
+
+---
+
+## 📊 Key Engineering Achievements
+
+* 🚀 **Speed Optimization:** Improved page load speed by 35% through lazy loading, asset optimization, and code-splitting (Google Lighthouse score: 65 ➡️ 95+)[cite: 1].
+* 📦 **Bundle Reduction:** Cut Webpack/Vite production bundle size by 20% by stripping redundant dependencies and implementing dynamic imports[cite: 1].
+* ⚡ **API Efficiency:** Reduced API response latency by 40% using optimized query structures and caching mechanisms.
+
+---
+
+## 📬 Let's Connect!
+
+- **Email:** [karmakartanmay317@gmail.com](mailto:karmakartanmay317@gmail.com)
+- **LinkedIn:** [linkedin.com/in/tanmay-karmakar](https://linkedin.com)
+- **Location:** Kolkata, West Bengal, India
