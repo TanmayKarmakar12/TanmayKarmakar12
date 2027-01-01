@@ -1,7 +1,7 @@
 # Hi there, I'm Tanmay Karmakar 👋 
 ### Mern-Stack Developer | React.js | TypeScript | Next.js | Node.js + Express.js | MongoDB
 
-I am a results-driven **Frontend Developer** with a background in Computer Science (B.Sc., 9.28 CGPA) from Asutosh College, Kolkata. I specialize in building scalable, component-driven web applications using **React.js+TypeScript, Next.js, Node.js + Express.js,  JavaScript (ES6+), MongoDB, Cloudinary and Tailwind CSS**. 
+I am a results-driven **Mern Stack Developer** with a background in Computer Science (B.Sc., 9.28 CGPA) from Asutosh College, Kolkata. I specialize in building scalable, component-driven web applications using **React.js+TypeScript, Next.js, Node.js + Express.js,  JavaScript (ES6+), MongoDB, Cloudinary and Tailwind CSS**. 
 
 ⚡ **Key Highlight:** Passionate about web performance optimization—I recently refactored React architectures to boost frontend loading speeds by **35%**, driving Google Lighthouse scores from **65 to 95+**.
 
